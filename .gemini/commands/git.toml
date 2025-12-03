@@ -1,0 +1,1 @@
+prompt = "请你提交 git commit ，并按 diff 生成 commit message，commit 成功后告诉我 commmit 的 index 和 message"

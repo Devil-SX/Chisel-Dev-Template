@@ -1,0 +1,16 @@
+# (Simulation) Verilator
+verilatorVersion: 5.024
+
+# (Design) Scala & Chisel & Mill
+scalaVersion: 2.13.10
+chiselVersion: 6.0.0
+chiselPluginVersion: 6.0.0
+scalaTestVersion: None
+scalafmtVersion: 3.7.15
+millVersion: 0.11.5
+sbtVersion: None
+
+# (Verification) Python & Cocotb & torchbit
+pythonVersion: 3.12
+cocotbVersion: 1.8.0
+torchbitVersion: 1.0.0
